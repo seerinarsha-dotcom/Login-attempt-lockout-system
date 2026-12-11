@@ -1,0 +1,18 @@
+test_correct_password_refused_during_lock (test_login_system.LoginSystemTests.test_correct_password_refused_during_lock) ... ok
+test_fresh_counter_after_lock_expires (test_login_system.LoginSystemTests.test_fresh_counter_after_lock_expires) ... ok
+test_invalid_username_not_logged_raw (test_login_system.LoginSystemTests.test_invalid_username_not_logged_raw) ... ok
+test_lock_is_per_account (test_login_system.LoginSystemTests.test_lock_is_per_account) ... ok
+test_lock_message_shows_remaining_time (test_login_system.LoginSystemTests.test_lock_message_shows_remaining_time) ... ok
+test_log_records_attempts_without_passwords (test_login_system.LoginSystemTests.test_log_records_attempts_without_passwords) ... ok
+test_login_works_a_moment_after_lock_ends (test_login_system.LoginSystemTests.test_login_works_a_moment_after_lock_ends) ... ok
+test_login_works_after_lock_ends (test_login_system.LoginSystemTests.test_login_works_after_lock_ends) ... ok
+test_passwords_stored_only_as_salted_hashes (test_login_system.LoginSystemTests.test_passwords_stored_only_as_salted_hashes) ... ok
+test_successful_login_resets_counter (test_login_system.LoginSystemTests.test_successful_login_resets_counter) ... ok
+test_three_wrong_attempts_lock_account (test_login_system.LoginSystemTests.test_three_wrong_attempts_lock_account) ... ok
+test_unknown_user_locks_like_real_account (test_login_system.LoginSystemTests.test_unknown_user_locks_like_real_account) ... ok
+test_unknown_user_same_response_as_wrong_password (test_login_system.LoginSystemTests.test_unknown_user_same_response_as_wrong_password) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.038s
+
+OK
